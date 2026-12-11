@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-system-hepatobiliary-pancreatic",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/system_hepatobiliary_pancreatic.vibe",
+  "manifest": "manifest.q42.yaml"
+}
